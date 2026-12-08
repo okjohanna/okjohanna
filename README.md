@@ -1,6 +1,6 @@
 <div align="center">
 
-### <img src="https://bettysgraphics.neocities.org/images/gadgets/clippy%201.gif" width="90px">Hi, I'm Johanna<img src="https://bettysgraphics.neocities.org/images/gadgets/clippy%201.gif" width="90px">
+### Hi, I'm Johanna
 ___
 
 A second-year Software Development student passionate about art, video games and Internet culture
@@ -22,6 +22,7 @@ ___
 <br/>
 
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 <br/>
